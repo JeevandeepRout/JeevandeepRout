@@ -108,4 +108,6 @@ Includes password recovery and essential security features.
 
 <br/>
 
-
+<div align="center">
+  <img src="assets/waving-footer.svg" alt="Waving-footer" width="100%" />
+</div>
